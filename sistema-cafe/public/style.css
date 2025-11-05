@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: rgb(238, 235, 234);
+  background:
+  color #3E2723;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  background: rgba(240, 235, 235, 0.906);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+header {
+body {
+ body {
+.destaque-marrom {
+  background-color: #6D4C41; /* marrom médio */
+  color: #493838;              /* texto branco */
+  padding: 6px 12px;         /* espaço interno */
+  border-radius: 8px;        /* cantos arredondados */
+  font-weight: bold;
+  display: inline-block;     /* garante que o fundo se ajuste ao texto */
+}  color: #4E342E;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+  background-color: lch(25.16% 18.68 40.51); /* marrom escuro apenas no cabeçalho */
+  color: hwb(0 13% 72% / 0.89);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #442c23;
+}
+}
+  color: #683d3db9;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+.tabs {
+  display: flex;
+  background: hsl(16, 32%, 43%);
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  background: transparent;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-btn.active, .tab-btn:hover {
+  background: lch(39.96% 17.74 43.2);
+  color: #412424;
+}
+
+.tab-content {
+  display: none;
+  padding: 20px;
+}
+
+.tab-content.active {
+  display: flex;
+  gap: 20px;
+}
+
+.cardapio, .carrinho {
+  flex: 1;
+}
+
+.cardapio h2, .carrinho h2 {
+  margin-bottom: 15px;
+  color: #6D4C41;
+}
+
+.item-cardapio {
+  background: #6932056b;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-cardapio button {
+  background: #8D6E63;
+  color: #5a3131;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#nome-cliente {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #BCAAA4;
+  border-radius: 6px;
+}
+
+.item-carrinho {
+  background: hwb(19 45% 42%);
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.total {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: right;
+  margin: 15px 0;
+}
+
+.btn-finalizar {
+  width: 100%;
+  padding: 14px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-finalizar:hover {
+  background: #45a049;
+}
+
+.stats {
+  display: grid;
+  gap: 15px;
+}
+
+.stat {
+  background: #FFF8E1;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .tab-content.active {
+    flex-direction: column;
+  }
+}
+/* Adicione no final do seu style.css */
+
+.pedido-historico {
+  background: #e29f7ef8;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  border-left: 4px solid #8D6E63;
+}
+
+.pedido-historico strong {
+  color: #6D4C41;
+  .btn-limpar-historico {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-limpar-historico:hover {
+  background: #c0392b;
+  transform: translateY(-1px);
+}
+/* FOTO NO CARDÁPIO */
+.item-imagem {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-right: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.item-cardapio {
+  display: flex;
+  align-items: center;
+  background: hsla(23, 21%, 38%, 0.842);
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.item-cardapio:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info small {
+  color: #777;
+  font-size: 0.85rem;
+}
+
+/* COMBOS */
+.item-cardapio.combo {
+  background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+  border: 2px solid #FF9800;
+  position: relative;
+}
+
+.item-cardapio.combo::before {
+  content: "COMBO";
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  background: #FF5722;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* PREÇOS */
+.preco {
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+.preco-antigo {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9rem;
+  margin-right: 6px;
+}
+
+.preco-atual {
+  color: #2E7D32;
+  font-size: 1.1rem;
+}
+
+.desconto {
+  background: #4CAF50;
+  color: white;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+
+.categoria h4 {
+  color: #6D4C41;
+  border-bottom: 2px solid hsl(16, 41%, 26%);
+  padding-bottom: 8px;
+  margin: 25px 0 15px;
+  font-size: 1.2rem;
+}
+}
+    
+/* Adições */
+select#pagamento {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #BCAAA4;
+    border-radius: 6px;
+}
+
+#admin form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
